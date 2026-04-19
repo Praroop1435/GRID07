@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-brand-yellow: #FFE500;
+  --color-brand-purple: #9B5CFF;
+  --color-brand-bg: #000000;
+  --color-brand-text: #FFFFFF;
+  --color-brand-text-dark: #1A1A1A;
+  --font-bebas: var(--font-bebas);
+  --font-plex: var(--font-plex);
+}
+
+body {
+  background-color: var(--color-brand-bg);
+  color: var(--color-brand-text);
+}
