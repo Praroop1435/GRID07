@@ -1,22 +1,12 @@
 import type { Metadata } from "next";
-import { Bebas_Neue, IBM_Plex_Mono } from "next/font/google";
+import { Inter } from "next/font/google";
 import "./globals.css";
 
-const bebas = Bebas_Neue({ 
-  subsets: ["latin"], 
-  weight: "400", 
-  variable: "--font-bebas" 
-});
-
-const plexMono = IBM_Plex_Mono({ 
-  subsets: ["latin"], 
-  weight: ["400", "500", "600", "700"], 
-  variable: "--font-plex" 
-});
+const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
 export const metadata: Metadata = {
-  title: "GRID07 - AI Routing",
-  description: "Cognitive Routing & RAG Architecture",
+  title: "Cognitive Routing Hub",
+  description: "AI Agent Routing & Autonomous Content Generation Architecture",
 };
 
 export default function RootLayout({
@@ -25,8 +15,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className="bg-black">
-      <body className={`${bebas.variable} ${plexMono.variable} font-mono bg-black text-white antialiased`}>
+    <html lang="en" className="bg-slate-50">
+      <body className={`${inter.variable} font-sans bg-slate-50 text-slate-900 antialiased selection:bg-blue-100 selection:text-blue-900`}>
         {children}
       </body>
     </html>

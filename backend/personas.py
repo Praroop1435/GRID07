@@ -30,7 +30,7 @@ PERSONA_C_DESC = (
 )
 
 PERSONAS = {
-    "bot_A": PERSONA_A_DESC,
-    "bot_B": PERSONA_B_DESC,
-    "bot_C": PERSONA_C_DESC
+    "Tech_Maximalist": PERSONA_A_DESC,
+    "Skeptical_Doomer": PERSONA_B_DESC,
+    "Finance_Quant": PERSONA_C_DESC
 }
